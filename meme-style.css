@@ -1,0 +1,85 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling - black background */
+body {
+    background-color: #000000;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main container */
+.meme-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Meme box */
+.meme-box {
+    text-align: center;
+    max-width: 700px;
+}
+
+/* Image styling */
+.meme-box img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border: 8px solid #ffffff;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Top text styling */
+.top-text {
+    color: #ffffff;
+    font-size: 3.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 30px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+}
+
+/* Bottom text styling */
+.bottom-text {
+    color: #ffffff;
+    font-size: 1.8em;
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-style: italic;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .top-text {
+        font-size: 2.5em;
+    }
+    
+    .bottom-text {
+        font-size: 1.3em;
+    }
+    
+    .meme-box img {
+        border: 5px solid #ffffff;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-text {
+        font-size: 1.8em;
+    }
+    
+    .bottom-text {
+        font-size: 1em;
+    }
+}
